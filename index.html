@@ -461,10 +461,10 @@
                         <h3>🚛 Ağır Vasıta &amp; Ticari</h3>
                         <p>Uzun yol tır/çekici filoları, kamyonlar, otobüsler ve ticari araçlar için uzun değişim ömürlü dizel motor yağları ile ağır yüklü manuel/otomatik şanzıman ve diferansiyel yağları.</p>
                         <div class="quick-cat-tags">
-                            <button type="button" class="quick-cat-tag" onclick="quickSelectCategory('Ağır Vasıta Motor Yağları', '10W-40')">10W-40 Ağır Hizmet</button>
-                            <button type="button" class="quick-cat-tag" onclick="quickSelectCategory('Ağır Vasıta Motor Yağları', '15W-40')">15W-40 Dizel</button>
-                            <button type="button" class="quick-cat-tag" onclick="quickSelectCategory('Şanzıman Yağları', '80W-90 ve 85W-140 (Ağır Hizmet)')">80W-90 / 85W-140</button>
-                            <button type="button" class="quick-cat-tag" onclick="quickSelectCategory('Şanzıman Yağları', 'ATF (Otomatik ve Direksiyon)')">ATF &amp; 75W-80</button>
+                            <button type="button" class="quick-cat-tag" onclick="quickSelectCategory('Ağır Vasıta Motor Yağları', '10W40 (Ağır Hizmet)')">10W-40 Ağır Hizmet</button>
+                            <button type="button" class="quick-cat-tag" onclick="quickSelectCategory('Ağır Vasıta Motor Yağları', '15W40')">15W-40 Dizel</button>
+                            <button type="button" class="quick-cat-tag" onclick="quickSelectCategory('Şanzıman Yağları', '80W90')">80W-90 / 85W-140</button>
+                            <button type="button" class="quick-cat-tag" onclick="quickSelectCategory('Şanzıman Yağları', 'ATF')">ATF &amp; 75W-80</button>
                         </div>
                     </div>
                     <div class="quick-cat-links">
@@ -478,8 +478,8 @@
                         <h3>🏭 Sanayi &amp; İş Makineleri</h3>
                         <p>Ostim ve İvedik imalat atölyeleri, CNC tezgahları, enjeksiyon/hidrolik presler ve ekskavatör-loder iş makineleri için yüksek basınçlı hidrolik, kızak, kompresör yağları ve gresler.</p>
                         <div class="quick-cat-tags">
-                            <button type="button" class="quick-cat-tag" onclick="quickSelectCategory('Hidrolik Yağlar', 'ISO VG 46 (HLP 46)')">Hidrolik HLP 46</button>
-                            <button type="button" class="quick-cat-tag" onclick="quickSelectCategory('Hidrolik Yağlar', 'ISO VG 68 (HLP 68)')">Hidrolik HLP 68</button>
+                            <button type="button" class="quick-cat-tag" onclick="quickSelectCategory('Hidrolik Yağlar', '46 Numara')">Hidrolik HLP 46</button>
+                            <button type="button" class="quick-cat-tag" onclick="quickSelectCategory('Hidrolik Yağlar', '68 Numara')">Hidrolik HLP 68</button>
                             <button type="button" class="quick-cat-tag" onclick="quickSelectCategory('Endüstriyel Yağlar', 'Kızak Yağı')">Kızak VG 68</button>
                             <button type="button" class="quick-cat-tag" onclick="quickSelectCategory('Endüstriyel Yağlar', 'Kompresör Yağı')">Kompresör Yağı</button>
                         </div>
@@ -563,7 +563,7 @@
                             </td>
                             <td>
                                 Shell (Rimula R4X/R5E, Spirax), Mobil (Delvac Modern, Mobilube HD), Castrol (Vecton), Petrol Ofisi (Maximus), TotalEnergies (Rubia)<br>
-                                <small style="color:var(--text-muted);">7L, 18L/20L Kova-Teneke, 208L Varil</small>
+                                <small style="color:var(--text-muted);">7L, 18L/20L Kova-Teneke, 208–209L Varil (markaya göre)</small>
                             </td>
                             <td>
                                 <button type="button" class="table-action-link" onclick="quickSelectCategory('Ağır Vasıta Motor Yağları', '')">Ağır Vasıta Seç ↑</button><br><br>
@@ -588,10 +588,10 @@
                             </td>
                             <td>
                                 Shell (Tellus, Tonna, Corena, Omala), Mobil (DTE, Vactra, Rarus), Castrol (Hyspin), Petrol Ofisi (Hydro Oil HD), Borax<br>
-                                <small style="color:var(--text-muted);">16Kg Kova, 20L Bidon, 208L Varil, IBC</small>
+                                <small style="color:var(--text-muted);">16Kg Kova, 20L Bidon, 208–209L Varil, IBC (ambalaj markaya göre değişir; ürün sayfasında teyit edin)</small>
                             </td>
                             <td>
-                                <button type="button" class="table-action-link" onclick="quickSelectCategory('Hidrolik Yağlar', 'ISO VG 46 (HLP 46)')">HLP 46 / 68 Seç ↑</button><br><br>
+                                <button type="button" class="table-action-link" onclick="quickSelectCategory('Hidrolik Yağlar', '46 Numara')">HLP 46 / 68 Seç ↑</button><br><br>
                                 <a href="/toptan" style="font-size:12px;color:var(--accent);font-weight:600;text-decoration:underline;">Sanayi Kataloğu →</a>
                             </td>
                         </tr>
@@ -890,15 +890,40 @@
     }
 
     // HIZLI YAĞ SEÇİM REHBERİNDEN AKILLI SEÇİCİYİ TETİKLEYEN FONKSİYON
+    // Kısayol etiketini (örn. "HLP 68", "15W-40") veritabanındaki gerçek alt kategori anahtarına çevirir.
+    function normalizeKey(v) {
+        return String(v || '').toLocaleLowerCase('tr-TR').replace(/[^0-9a-zçğıöşü]/g, '');
+    }
+    function resolveSubCategory(mainCat, subCat) {
+        if (!subCat || !db[mainCat] || Array.isArray(db[mainCat])) return '';
+        const keys = Object.keys(db[mainCat]);
+        if (keys.includes(subCat)) return subCat;
+        const target = normalizeKey(subCat);
+        const exact = keys.find(k => normalizeKey(k) === target);
+        if (exact) return exact;
+        // Viskozite numarası ile eşleştir (örn. "ISO VG 68 (HLP 68)" -> "68 Numara")
+        const num = (String(subCat).match(/\d+/g) || []).pop();
+        if (num) {
+            const byNum = keys.find(k => new RegExp('(^|\\D)' + num + '(\\D|$)').test(k));
+            if (byNum) return byNum;
+        }
+        return '';
+    }
+
     function quickSelectCategory(mainCat, subCat) {
         const mainSelect = document.getElementById('mainCategory');
         const subSelect = document.getElementById('subCategory');
-        if (!mainSelect) return;
+        if (!mainSelect || !db[mainCat]) return;
+        // 1) Ana kategoriyi seç ve alt kategori seçeneklerini yükle
         mainSelect.value = mainCat;
         loadSubCategories();
-        if (subCat && subSelect && !subSelect.disabled) {
-            subSelect.value = subCat;
+        // 2) Numara/viskoziteyi sabitle ve listeyi tek seferde yenile
+        const resolved = resolveSubCategory(mainCat, subCat);
+        if (resolved && subSelect && !subSelect.disabled) {
+            subSelect.value = resolved;
             displayProducts();
+        } else if (subCat) {
+            console.warn('Kısayol alt kategorisi bulunamadı:', mainCat, subCat);
         }
         const selectorEl = document.getElementById('selector');
         if (selectorEl) {
@@ -1247,7 +1272,7 @@
                         <p class="product-desc">${p.desc}</p>
                     </div>
                     <div class="btn-add-container">
-                        <button class="btn-add" onclick="addToCart('${uniqueId}', this)">
+                        <button type="button" class="btn-add" aria-label="${uniqueId} ürününü sepete ekle" data-brand="${p.brand}" data-product="${p.name}" onclick="addToCart('${uniqueId}', this)">
                             <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"></path></svg>
                             Sepete Ekle
                         </button>
@@ -1306,7 +1331,7 @@
             cartUl.innerHTML += `
                 <li class="cart-item">
                     <div style="line-height:1.4;"><span class="cart-item-qty">${cart[k]}x</span> ${k}</div>
-                    <button class="btn-remove" onclick="removeCart('${k}')">Kaldır</button>
+                    <button type="button" class="btn-remove" aria-label="${k} ürününü sepetten kaldır" onclick="removeCart('${k}')">Kaldır</button>
                 </li>`;
         });
     }
