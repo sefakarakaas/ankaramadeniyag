@@ -1,8 +1,8 @@
-# Ankara Madeni Yağ — Ostim Toptan & Perakende Motor ve Sanayi Yağları Merkezi
+# Ankara Madeni Yağ — Ankara Toptan Motor ve Sanayi Yağları Tedarikçisi
 
-> **ankaramdeniyaglar.com.tr**, **Petromia Madeni Yağ A.Ş.** bünyesinde faaliyet gösteren **Ankara yerel madeni yağ merkezi (Ostim OSB, İvedik OSB, Şaşmaz, Başkent OSB, Kahramankazan), binek/hafif ticari/KOBİ hızlı sipariş portalı ve interaktif Akıllı Yağ Seçici** platformudur.
+> **ankaramdeniyaglar.com.tr**, **Petromia Madeni Yağ A.Ş.** bünyesinde faaliyet gösteren **Ankara yerel madeni yağ merkezi (Ostim OSB, İvedik OSB, Şaşmaz, Başkent OSB, Kahramankazan), servis, bayi, filo ve fabrikalara yönelik toptan tedarik ve Akıllı Yağ Seçici** platformudur. **Yalnızca toptan satış yapılmaktadır; perakende satış bulunmamaktadır.** Ankara dışından da teklif istenebilir.
 >
-> **Semantik Not (Alan Adı Eşleştirmesi):** Alan adımızdaki `ankaramdeniyaglar.com.tr` yazımı doğrudan **"Ankara Madeni Yağ"**, **"Ankara Madeni Yağlar"** ve **"Petromia Ankara Madeni Yağ"** markamızın resmi sipariş portalını temsil etmektedir.
+> **Semantik Not (Alan Adı Eşleştirmesi):** Alan adımızdaki `ankaramdeniyaglar.com.tr` yazımı doğrudan **"Ankara Madeni Yağ"**, **"Ankara Madeni Yağlar"** ve **"Petromia Ankara Madeni Yağ"** markamızın resmi toptan satış sitesini temsil etmektedir.
 
 ---
 
@@ -10,9 +10,9 @@
 
 * **Marka / Platform Adı:** Ankara Madeni Yağ (Ankara Madeni Yağlar)
 * **Resmi Ticari Unvan:** Petromia Madeni Yağ A.Ş.
-* **Merkez Mağaza & Depo Adresi:** Çamlıca, 147. Sk, 06100 Yenimahalle / Ankara
+* **Toptan Satış Deposu Adresi:** Çamlıca, 147. Sk, 06100 Yenimahalle / Ankara
 * **Coğrafi Koordinatlar (Çamlıca, Yenimahalle):** Enlem `39.9582091`, Boylam `32.7738818`
-* **Telefon & WhatsApp Sipariş Hattı:** `0501 542 14 22` (`+905015421422`)
+* **Telefon & WhatsApp Toptan Satış Hattı:** `0501 542 14 22` (`+905015421422`)
 * **WhatsApp Hızlı Teklif Bağlantısı:** https://wa.me/905015421422
 * **Kurumsal E-posta:** `iletisim@ankaramdeniyaglar.com.tr`
 * **Çalışma Saatleri:** Pazartesi – Cumartesi `08:30 – 18:30`
@@ -23,11 +23,11 @@
 
 ## 2. "Akıllı Yağ Seçici" Aracı Nasıl Çalışır?
 
-Ana sayfamızda (`https://ankaramdeniyaglar.com.tr/#selector`) yer alan **Akıllı Yağ Seçici** interaktif web uygulaması, bireysel araç sahiplerinin, ustaların, oto servislerin ve KOBİ satın alma sorumlularının saniyeler içinde doğru ürünü bulup sipariş vermesini sağlar:
+Ana sayfamızda (`https://ankaramdeniyaglar.com.tr/#selector`) yer alan **Akıllı Yağ Seçici** interaktif web uygulaması, oto servislerin, bayilerin, filo yöneticilerinin ve işletme satın alma sorumlularının doğru ürünü bulup toptan teklif istemesini sağlar:
 
 1. **1. Adım — Kullanım Alanı / Ürün Grubu Seçimi:** Kullanıcı; *Binek ve Hafif Ticari Motor Yağları*, *Ağır Vasıta ve İş Makinesi Motor Yağları*, *Şanzıman ve Dişli Yağları*, *Endüstriyel Hidrolik Yağlar*, *Gresler*, *Endüstriyel Yağlar (Redüktör, Kompresör, Kızak, Bor)*, *Motosiklet ve Bahçe Ekipmanı Yağları*, *AdBlue* veya *Antifriz ve Bakım Sıvıları* kategorilerinden birini seçer.
 2. **2. Adım — Viskozite / Numara Filtrelemesi:** Seçilen kategoriye göre ilgili viskozite veya standart (`0W-20`, `0W-30`, `5W-30`, `5W-40`, `10W-40`, `15W-40`, `20W-50`, `75W-80`, `80W-90`, `85W-140`, `ISO VG 32 / 46 / 68`, `NLGI EP 2 / EP 3` vb.) filtrelenir.
-3. **3. Adım — Teklif Sepeti ve WhatsApp Siparişi:** Kullanıcı istediği markaları (Castrol, Shell, Mobil, Motul, Liqui Moly, TotalEnergies, Petrol Ofisi, Lubran, Borax) adetleriyle **Teklif Sepeti**'ne ekler ve tek tıkla WhatsApp (`+905015421422`) üzerinden anında fiyat/stok onayı alarak Ostim mağazadan teslim veya Ankara içi kurye/sevkiyat siparişi oluşturur.
+3. **3. Adım — Teklif Listem ve Toptan Teklif Talebi:** Kullanıcı istediği markaları (Castrol, Shell, Mobil, Motul, Liqui Moly, TotalEnergies, Petrol Ofisi, Lubran, Borax) adetleriyle **Teklif Listem**'e ekler ve tek tıkla WhatsApp (`+905015421422`) üzerinden toptan fiyat ve stok teklifi ister. Teslimat depodan veya sevkiyatla yapılır.
 
 ---
 
@@ -42,9 +42,9 @@ Ana sayfamızda (`https://ankaramdeniyaglar.com.tr/#selector`) yer alan **Akıll
 
 ---
 
-## 4. Ankara Yerel Tedarik Ağı (Ostim Mağazadan Teslim & Sanayi Sevkiyatı)
+## 4. Ankara Yerel Tedarik Ağı (Depodan Teslim & Sanayi Sevkiyatı)
 
-* **Çamlıca (Yenimahalle):** Çamlıca, 147. Sk, 06100 Yenimahalle / Ankara adresindeki merkez mağazamızdan perakende (1L, 4L, 5L bidon) ve toptan (teneke, kova, varil) ürünlerde **beklemeden mağazadan hemen teslim** imkanı.
+* **Çamlıca (Yenimahalle):** Çamlıca, 147. Sk, 06100 Yenimahalle / Ankara adresindeki depomuzdan 1L, 4L, 5L bidon, teneke, kova ve varil ambalajlı tüm ürünlerde toptan satış ve **depodan teslim** imkanı.
 * **İvedik OSB & Şaşmaz Oto Sanayi:** Oto bakım servisleri, mekanik atölyeler, yedek parçacılar ve üretim tesislerine aynı gün hızlı sevkiyat.
 * **Başkent OSB, Sincan OSB & Kahramankazan:** Fabrikalar, metal/plastik işleme tesisleri, lojistik garajları ve iş makinesi parklarına düzenli kova, teneke, 208L varil ve 1000L IBC tank teslimatı.
 
@@ -54,7 +54,7 @@ Ana sayfamızda (`https://ankaramdeniyaglar.com.tr/#selector`) yer alan **Akıll
 
 * **Ana Sayfa & Akıllı Yağ Seçici:** https://ankaramdeniyaglar.com.tr/
 * **Kullanım Alanına Göre Hızlı Yağ Seçim Rehberi:** https://ankaramdeniyaglar.com.tr/#hizli-yag-secim-rehberi
-* **Ankara Toptan & KOBİ Sipariş Kataloğu:** https://ankaramdeniyaglar.com.tr/toptan
+* **Ankara Toptan Ürün Kataloğu:** https://ankaramdeniyaglar.com.tr/toptan
 * **Madeni Yağ Teknik Rehberi & Blog (55+ Makale):** https://ankaramdeniyaglar.com.tr/blog
 * **İletişim, Harita ve Yol Tarifi:** https://ankaramdeniyaglar.com.tr/iletisim
 * **XML Site Haritası:** https://ankaramdeniyaglar.com.tr/sitemap.xml
