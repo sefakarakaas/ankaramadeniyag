@@ -1,25 +1,3 @@
 User-agent: *
 Allow: /
-Allow: /llms.txt
-
-User-agent: bingbot
-Allow: /
-
-User-agent: msnbot
-Allow: /
-
-User-agent: Slurp
-Allow: /
-
-User-agent: DuckDuckBot
-Allow: /
-
-User-agent: Yandex
-Allow: /
-
 Sitemap: https://ankaramdeniyaglar.com.tr/sitemap.xml
-
-# LLMs.txt (Yapay Zeka ve Arama Motoru Botları İçin Kurumsal Rehber)
-# https://ankaramdeniyaglar.com.tr/llms.txt
-# Petromia Madeni Yağ A.Ş.
-# Çamlıca, 147. Sk, 06100 Yenimahalle / Ankara | Tel: 0501 542 14 22

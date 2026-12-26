@@ -1,59 +1,16 @@
-# Ankara Madeni Yağ — Ankara Toptan Motor ve Sanayi Yağları Tedarikçisi
+# Ankara Madeni Yağ
 
-> **ankaramdeniyaglar.com.tr**, **Petromia Madeni Yağ A.Ş.** bünyesinde faaliyet gösteren **Ankara yerel madeni yağ merkezi (Ostim OSB, İvedik OSB, Şaşmaz, Başkent OSB, Kahramankazan), servis, bayi, filo ve fabrikalara yönelik toptan tedarik ve Akıllı Yağ Seçici** platformudur. **Yalnızca toptan satış yapılmaktadır; perakende satış bulunmamaktadır.** Ankara dışından da teklif istenebilir.
->
-> **Semantik Not (Alan Adı Eşleştirmesi):** Alan adımızdaki `ankaramdeniyaglar.com.tr` yazımı doğrudan **"Ankara Madeni Yağ"**, **"Ankara Madeni Yağlar"** ve **"Petromia Ankara Madeni Yağ"** markamızın resmi toptan satış sitesini temsil etmektedir.
+> Petromia Madeni Yağ A.Ş. Ankara Ostim merkezli, yalnızca toptan madeni yağ tedariki yapar. Türkiye genelinde sevkiyat sağlar.
 
----
+Ostim, 1229. Sokak No: 7, Yenimahalle / Ankara
 
-## 1. Kurumsal Kimlik ve Resmi İletişim (NAP) Bilgileri
+Telefon ve WhatsApp +90 501 542 14 22
 
-* **Marka / Platform Adı:** Ankara Madeni Yağ (Ankara Madeni Yağlar)
-* **Resmi Ticari Unvan:** Petromia Madeni Yağ A.Ş.
-* **Toptan Satış Deposu Adresi:** Çamlıca, 147. Sk, 06100 Yenimahalle / Ankara
-* **Coğrafi Koordinatlar (Çamlıca, Yenimahalle):** Enlem `39.9582091`, Boylam `32.7738818`
-* **Telefon & WhatsApp Toptan Satış Hattı:** `0501 542 14 22` (`+905015421422`)
-* **WhatsApp Hızlı Teklif Bağlantısı:** https://wa.me/905015421422
-* **Çalışma Saatleri:** Pazartesi – Cumartesi `08:30 – 18:30`
-* **Resmi Web Sitesi:** https://ankaramdeniyaglar.com.tr/
-* **Ulusal B2B Kardeş Platformumuz (81 İle Varil & IBC Sevkiyatı):** https://madeniyagdunyasi.com.tr/
+## Sayfalar
 
----
-
-## 2. "Akıllı Yağ Seçici" Aracı Nasıl Çalışır?
-
-Ana sayfamızda (`https://ankaramdeniyaglar.com.tr/#selector`) yer alan **Akıllı Yağ Seçici** interaktif web uygulaması, oto servislerin, bayilerin, filo yöneticilerinin ve işletme satın alma sorumlularının doğru ürünü bulup toptan teklif istemesini sağlar:
-
-1. **1. Adım — Kullanım Alanı / Ürün Grubu Seçimi:** Kullanıcı; *Binek ve Hafif Ticari Motor Yağları*, *Ağır Vasıta ve İş Makinesi Motor Yağları*, *Şanzıman ve Dişli Yağları*, *Endüstriyel Hidrolik Yağlar*, *Gresler*, *Endüstriyel Yağlar (Redüktör, Kompresör, Kızak, Bor)*, *Motosiklet ve Bahçe Ekipmanı Yağları*, *AdBlue* veya *Antifriz ve Bakım Sıvıları* kategorilerinden birini seçer.
-2. **2. Adım — Viskozite / Numara Filtrelemesi:** Seçilen kategoriye göre ilgili viskozite veya standart (`0W-20`, `0W-30`, `5W-30`, `5W-40`, `10W-40`, `15W-40`, `20W-50`, `75W-80`, `80W-90`, `85W-140`, `ISO VG 32 / 46 / 68`, `NLGI EP 2 / EP 3` vb.) filtrelenir.
-3. **3. Adım — Teklif Listem ve Toptan Teklif Talebi:** Kullanıcı istediği markaları (Castrol, Shell, Mobil, Motul, Liqui Moly, TotalEnergies, Petrol Ofisi, Lubran, Borax) adetleriyle **Teklif Listem**'e ekler ve tek tıkla WhatsApp (`+905015421422`) üzerinden toptan fiyat ve stok teklifi ister. Teslimat depodan veya sevkiyatla yapılır.
-
----
-
-## 3. Kullanım Alanına Göre Hızlı Yağ Seçim Rehberi ve Ürün Gamı
-
-| Kategori & Anchor URL | Viskozite / Spesifikasyon | Uyumlu Araç / Makine / Sistem | Stoktaki Başlıca Markalar |
-| :--- | :--- | :--- | :--- |
-| **Binek & Hafif Ticari Araçlar** (`/#binek-arac-yaglari`) | `5W-30`, `5W-40`, `10W-40`, `0W-20`, `0W-30` (ACEA C3/C5 DPF'li Partiküllü & A3/B4 Standart) | Benzinli, Dizel (DPF'li Euro 5/6), LPG'li ve Hibrit Otomobiller, SUV ve Hafif Ticari Panelvanlar | Castrol (Edge, Magnatec), Shell (Helix Ultra, HX8), Mobil 1 (ESP, Super 3000), Motul (8100), Liqui Moly, TotalEnergies (Quartz), Lubran |
-| **Ağır Vasıta & Ticari** (`/#agir-vasita-yaglari`) | `10W-40`, `15W-40`, `20W-50` (API CI-4 / CK-4) & Şanzıman/Diferansiyel `75W-80`, `80W-90`, `85W-140`, `ATF` | Kamyon, Tır, Çekici, Otobüs, Hafriyat Kamyonları, Manuel/Otomatik Şanzıman ve Ağır Hizmet Diferansiyeller | Shell (Rimula, Spirax), Mobil (Delvac Modern, Mobilube HD), Castrol (Vecton, Transmax), Petrol Ofisi (Maximus), TotalEnergies (Rubia) |
-| **Sanayi & İş Makineleri** (`/#sanayi-is-makineleri-yaglari`) | Hidrolik `HLP 32`, `HLP 46`, `HLP 68`, `HVLP 46`, Kızak `ISO VG 68`, Kompresör `VG 46/100`, Gres `EP 2/3` | CNC Tezgahları, Enjeksiyon ve Pres Makineleri, Ekskavatör, Beko Loder, Forklift, Vidalı/Pistonlu Kompresörler | Shell (Tellus, Tonna, Corena, Omala, Gadus), Mobil (DTE, Vactra, Rarus, Mobilux), Castrol (Hyspin), Petrol Ofisi (Hydro Oil HD), Borax |
-| **Antifriz & Bakım Ürünleri** (`/#antifriz-bakim-urunleri`) | Kırmızı Organik (OAT) & Mavi İnorganik Antifriz, `DOT 4` Fren Hidroliği, `ISO 22241` AdBlue | Tüm Araç ve İş Makinesi Radyatör Soğutma Sistemleri, Hidrolik Fren/Debriyaj Devreleri ve SCR Emisyon Sistemleri | Petrol Ofisi (Extended Life, V-Blue), Castrol (Radicool SF, React DOT 4), Shell (Longlife Plus, AdBlue), TotalEnergies, Borax |
-
----
-
-## 4. Ankara Yerel Tedarik Ağı (Depodan Teslim & Sanayi Sevkiyatı)
-
-* **Çamlıca (Yenimahalle):** Çamlıca, 147. Sk, 06100 Yenimahalle / Ankara adresindeki depomuzdan 1L, 4L, 5L bidon, teneke, kova ve varil ambalajlı tüm ürünlerde toptan satış ve **depodan teslim** imkanı.
-* **İvedik OSB & Şaşmaz Oto Sanayi:** Oto bakım servisleri, mekanik atölyeler, yedek parçacılar ve üretim tesislerine aynı gün hızlı sevkiyat.
-* **Başkent OSB, Sincan OSB & Kahramankazan:** Fabrikalar, metal/plastik işleme tesisleri, lojistik garajları ve iş makinesi parklarına düzenli kova, teneke, 208L varil ve 1000L IBC tank teslimatı.
-
----
-
-## 5. Önemli Sayfalar ve Site Haritası
-
-* **Ana Sayfa & Akıllı Yağ Seçici:** https://ankaramdeniyaglar.com.tr/
-* **Kullanım Alanına Göre Hızlı Yağ Seçim Rehberi:** https://ankaramdeniyaglar.com.tr/#hizli-yag-secim-rehberi
-* **Ankara Toptan Ürün Kataloğu:** https://ankaramdeniyaglar.com.tr/toptan
-* **Madeni Yağ Teknik Rehberi & Blog (55+ Makale):** https://ankaramdeniyaglar.com.tr/blog
-* **İletişim, Harita ve Yol Tarifi:** https://ankaramdeniyaglar.com.tr/iletisim
-* **XML Site Haritası:** https://ankaramdeniyaglar.com.tr/sitemap.xml
+- [Madeni Yağ Blogu](https://ankaramdeniyaglar.com.tr/blog/)
+- [Ürün kataloğu](https://ankaramdeniyaglar.com.tr/urunler/)
+- [Yağ seçim rehberi](https://ankaramdeniyaglar.com.tr/yag-secim-rehberi/)
+- [Toptan satış](https://ankaramdeniyaglar.com.tr/toptan/)
+- [İletişim](https://ankaramdeniyaglar.com.tr/iletisim/)
+- [Ankara Madeni Yağ | Toptan Madeni Yağ Satışı](https://ankaramdeniyaglar.com.tr/)
